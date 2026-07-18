@@ -13,6 +13,7 @@ import FinalCTA from '@/components/FinalCTA';
 import Footer from '@/components/Footer';
 import FloatingButton from '@/components/FloatingButton';
 import Popup from '@/components/Popup';
+import Navbar from '@/components/Navbar';
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -51,6 +52,7 @@ function App() {
         <PageLoader onComplete={() => setLoading(false)} />
       ) : (
         <main className="relative z-10 flex flex-col">
+          <Navbar />
           <Hero />
           <Stats />
           <Features />

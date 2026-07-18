@@ -28,7 +28,7 @@ export default function Hero() {
   }, []);
 
   return (
-    <section className="relative min-h-[100dvh] flex items-center justify-center px-4 pb-20 overflow-hidden">
+    <section className="relative min-h-[100dvh] flex items-center justify-center px-4 pt-20 pb-20 overflow-hidden">
       {/* Soft vignette overlay */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-black/40 to-black/80 pointer-events-none" />
 
