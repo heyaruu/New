@@ -13,7 +13,7 @@ export default function Popup() {
 
   // Show after 2s
   useEffect(() => {
-    const t = setTimeout(() => setIsVisible(true), 2000);
+    const t = setTimeout(() => setIsVisible(true), 5000);
     return () => clearTimeout(t);
   }, []);
 
