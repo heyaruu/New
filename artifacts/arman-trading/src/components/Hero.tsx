@@ -70,18 +70,7 @@ export default function Hero() {
                 filter: 'drop-shadow(0 0 10px rgba(0,191,255,0.45))',
               }}
             >
-              Pro
-            </span>
-            <br />
-            <span
-              style={{
-                background: 'linear-gradient(90deg, #00BFFF, #00FFA8)',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                filter: 'drop-shadow(0 0 10px rgba(0,255,168,0.45))',
-              }}
-            >
-              Trader
+              Pro Trader
             </span>
           </div>
         </h1>
